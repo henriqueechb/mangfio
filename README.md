@@ -1,176 +1,172 @@
 # mangfio.
 
-### Gestão inteligente para barbearias.
+### Tecnologia e gestão inteligente para barbearias.
 
-![Status](https://img.shields.io/badge/Status-Em_desenvolvimento-F47721?style=flat-square)
-![Figma](https://img.shields.io/badge/Figma-Prototipação-244D3B?style=flat-square&logo=figma)
-![Product Design](https://img.shields.io/badge/Product-Design-244D3B?style=flat-square)
-![SaaS](https://img.shields.io/badge/Business_Model-SaaS-F47721?style=flat-square)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Status](https://img.shields.io/badge/Status-Beta-F47721?style=flat-square)
 
 ## Sobre o projeto
 
 O Mangfio é um projeto autoral de desenvolvimento
-de uma plataforma SaaS voltada à gestão de
-barbearias.
+de uma plataforma SaaS full-stack voltada à
+gestão inteligente de barbearias.
 
-A proposta surgiu da investigação de problemas
-reais enfrentados por proprietários, profissionais
-e clientes do segmento.
+A solução nasceu de pesquisas de mercado,
+entrevistas com proprietários e identificação
+de oportunidades de melhoria na gestão
+operacional do segmento.
 
-O projeto busca integrar gestão operacional,
-agendamento inteligente, automação de processos,
-controle financeiro e experiência do cliente
-em uma única plataforma.
+O projeto evoluiu da concepção e prototipação
+para uma aplicação web em desenvolvimento,
+com persistência de dados, diferentes perfis
+de acesso e fluxos operacionais integrados.
 
-## Problema identificado
+## Objetivos
 
-A rotina administrativa das barbearias envolve
-diversos desafios relacionados à organização
-de horários, atendimento, controle financeiro
-e gerenciamento de profissionais.
+- Digitalizar a gestão de barbearias.
+- Automatizar processos operacionais.
+- Melhorar a experiência dos clientes.
+- Otimizar o gerenciamento de horários.
+- Centralizar informações financeiras.
+- Apoiar decisões gerenciais.
 
-A fragmentação dessas atividades pode gerar
-retrabalho, dificuldades operacionais e perda
-de oportunidades de atendimento.
+## Perfis de acesso
 
-## Pesquisa e descoberta
-
-O desenvolvimento do produto é orientado por
-práticas de Product Discovery e Design Thinking.
-
-As atividades realizadas incluem:
-
-- Entrevistas com proprietários de barbearias.
-- Pesquisa de mercado.
-- Análise de soluções concorrentes.
-- Identificação de necessidades dos usuários.
-- Levantamento de requisitos.
-- Definição de oportunidades de melhoria.
-- Planejamento da proposta de valor.
-
-## Público-alvo
-
-A plataforma considera três perfis de usuários:
-
-| Perfil | Necessidades |
+| Perfil | Responsabilidade |
 |---|---|
-| Proprietário | Gestão operacional e financeira |
-| Barbeiro | Organização da agenda e atendimentos |
-| Cliente | Agendamento e experiência de atendimento |
+| Cliente | Agendamentos e acompanhamento de serviços |
+| Barbeiro | Agenda e atividades profissionais |
+| Gestor | Gestão operacional e financeira |
+| Administrador | Administração da plataforma SaaS |
 
-## Funcionalidades planejadas
+## Módulos da aplicação
 
-### Agendamento
+- Agendamento digital.
+- Gestão de serviços e profissionais.
+- Gerenciamento de unidades.
+- Lista de espera inteligente.
+- Gestão financeira.
+- Planos e assinaturas.
+- Autenticação e controle de acesso.
+- Painéis administrativos.
+- Indicadores operacionais.
+- Gestão de atendimentos.
 
-- Agendamento digital de serviços.
-- Seleção de profissionais.
-- Gerenciamento de disponibilidade.
-- Lista de espera.
-- Confirmação de agendamentos.
-- Notificações e lembretes.
+Os módulos apresentam diferentes níveis
+de implementação e validação.
 
-### Gestão operacional
+## Stack tecnológica
 
-- Gerenciamento de profissionais.
-- Cadastro de serviços.
-- Organização dos atendimentos.
-- Acompanhamento de indicadores.
+| Tecnologia | Aplicação |
+|---|---|
+| Next.js | Framework full-stack |
+| React | Desenvolvimento de interfaces |
+| TypeScript | Tipagem e organização do código |
+| Tailwind CSS | Estilização |
+| Node.js | Ambiente de execução |
+| SQLite | Persistência da demonstração local |
+| PostgreSQL | Banco de dados relacional |
+| Supabase | Autenticação e integração de dados |
+| Stripe | Integração experimental de pagamentos |
+| PGlite | Testes de banco de dados |
+| Playwright | Verificação de interfaces |
+| ESLint | Qualidade do código |
+| Figma | Prototipação inicial |
 
-### Gestão financeira
+## Arquitetura
 
-- Controle de receitas e despesas.
-- Gerenciamento de comissões.
-- Acompanhamento de resultados.
-- Relatórios financeiros.
+A aplicação utiliza uma arquitetura full-stack
+baseada no Next.js App Router, com componentes
+React, processamento no servidor e integração
+com bancos de dados relacionais.
+
+O ambiente demonstrativo utiliza persistência
+local e dados fictícios, permitindo experimentar
+os fluxos operacionais sem utilizar dados reais
+de clientes.
+
+## Segurança e qualidade
+
+O desenvolvimento contempla:
+
+- Autenticação de usuários.
+- Controle de acesso por perfil.
+- Isolamento de dados entre estabelecimentos.
+- Validação de operações no servidor.
+- Prevenção de conflitos de agendamento.
+- Autenticação multifator em desenvolvimento.
+- Testes automatizados.
+- Verificações de acessibilidade.
+- Validação de tipos.
+
+A segurança e as integrações externas ainda
+dependem de homologação antes da produção.
+
+## Product Discovery
+
+O desenvolvimento foi precedido por:
+
+- Pesquisa de mercado.
+- Entrevistas com potenciais usuários.
+- Análise de concorrentes.
+- Levantamento de requisitos.
+- Definição da proposta de valor.
+- Prototipação de interfaces.
+- Planejamento da experiência do usuário.
 
 ## Identidade visual
 
-A identidade do Mangfio possui inspiração
-na cultura urbana do Recife e em referências
-do movimento Manguebeat.
+A marca possui inspiração na cultura urbana
+do Recife e no movimento Manguebeat.
 
-A proposta visual combina personalidade regional,
-modernidade e simplicidade.
-
-### Conceito cromático
+Paleta conceitual:
 
 - Laranja Frevo
 - Verde Mangue
 - Creme Areia
 - Preto Concreto
 
-### Tipografia
-
-- Montserrat
-- Inter
-
-## UI/UX Design
-
-O projeto de interface está sendo desenvolvido
-no Figma, considerando princípios de usabilidade,
-consistência visual e experiência do usuário.
-
-As atividades de design incluem:
-
-- Construção de fluxos de navegação.
-- Prototipação interativa.
-- Componentização de interfaces.
-- Variantes e estados de componentes.
-- Utilização de variáveis booleanas.
-- Interações condicionais.
-- Organização da jornada do usuário.
-
-## Ferramentas e metodologias
-
-| Ferramenta ou metodologia | Aplicação |
-|---|---|
-| Figma | Design e prototipação |
-| Product Discovery | Investigação de oportunidades |
-| Design Thinking | Desenvolvimento de soluções |
-| Benchmarking | Análise de mercado |
-| UX Research | Investigação das necessidades |
-| GitHub | Documentação do projeto |
+Tipografias: Montserrat e Inter.
 
 ## Roadmap
 
-- [x] Pesquisa inicial de mercado.
-- [x] Entrevistas com potenciais usuários.
-- [x] Análise de concorrentes.
-- [x] Definição da proposta de valor.
-- [x] Desenvolvimento da identidade visual.
-- [x] Prototipação inicial no Figma.
-- [ ] Finalização dos fluxos de navegação.
-- [ ] Testes de usabilidade.
-- [ ] Definição da arquitetura técnica.
-- [ ] Desenvolvimento do MVP funcional.
-- [ ] Integração com banco de dados.
-- [ ] Validação em ambiente real.
+- [x] Pesquisa de mercado.
+- [x] Levantamento de requisitos.
+- [x] Identidade visual.
+- [x] Prototipação inicial.
+- [x] Estruturação da aplicação full-stack.
+- [x] Desenvolvimento da demonstração local.
+- [x] Persistência local de dados.
+- [x] Implementação de testes automatizados.
+- [ ] Homologação das integrações externas.
+- [ ] Validação completa de segurança.
+- [ ] Testes com usuários reais.
+- [ ] Implantação em produção.
 - [ ] Lançamento comercial.
 
-## Competências aplicadas
+## Status do desenvolvimento
 
-- Product Design.
-- UI/UX Design.
-- Pesquisa de mercado.
-- Levantamento de requisitos.
-- Lógica aplicada a interfaces.
-- Prototipação interativa.
-- Planejamento de produtos digitais.
-- Modelagem de soluções.
-- Empreendedorismo e inovação.
+Versão 0.3.0 — Beta.
 
-## Status do projeto
+O projeto possui uma demonstração funcional
+em ambiente local e permanece em desenvolvimento.
 
-Em desenvolvimento, na etapa de planejamento
-e prototipação.
+Integrações externas, pagamentos, autenticação
+e demais recursos de produção ainda dependem
+de homologação e validação.
 
-As funcionalidades apresentadas representam
-o escopo planejado para o produto e não uma
-aplicação comercial finalizada.
+## Sobre este repositório
 
-Este repositório possui finalidade de portfólio
-e documentação pública. Informações estratégicas
-e comerciais são mantidas reservadas.
+Este repositório público possui finalidade
+de portfólio e apresentação do produto.
+
+O código-fonte comercial, as regras de negócio
+e a documentação técnica interna são reservados.
 
 ## Autor
 
